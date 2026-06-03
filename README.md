@@ -1,0 +1,2 @@
+# gam
+final hazırlık
